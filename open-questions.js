@@ -754,6 +754,7 @@ const MINE_DECK_VERSION = 8;
 const mineCalendars = [{from:MINE_DAY,order:dailyOrder}];
 function mineIds(seed, mode, version = MINE_DECK_VERSION) {
   if (mode === "daily") {
+    if (seed >= decemberStart) return decemberDaily(seed);
     const {from,order} = mineCalendars.findLast(period => seed >= period.from);
     const start = ((seed - from) * 8) % order.length;
     return Array.from({length:8}, (_,i) => order[(start + i) % order.length]);
@@ -1273,3 +1274,43 @@ Object.assign(minePacks,{
 });
 mineDecks[8]=rotationGroups.flat();
 mineCalendars.push({from:MINE_DAY+2,order:interleaveQuestionGroups(rotationGroups,20261125)});
+
+for (const card of decemberCards) add(...card);
+const decemberStart = Date.parse("2026-12-21") / 86400000;
+// Freeze this pool independently of future pack edits and live room versions.
+const decemberPool = [
+  ...mineDecks[8],
+  "daily-heist-films","films-with-submarines","films-with-storms","daily-rain-titles",
+  "daily-seventies-guitarists","instruments-with-hammers","albums-with-animals","daily-without-hands",
+  "things-with-hand-cranks","things-that-squeak","daily-dipping-foods","foods-on-skewers",
+  "foods-in-edible-wraps","marsupials","animals-that-build-nests","plants-with-thorns",
+  "animals-that-change-color","daily-metropolitan-capitals","lake-countries","volcanic-islands",
+  "rivers-through-capitals","bridge-cities","metals","programming","water-machines","spacecraft",
+  "observatory","solar-system-moons","races-with-wheels","daily-fishing-games","goal-sports",
+  "ice-sports","tile-laying-games","games-with-a-glider","dice-games","daily-cooking-anime",
+  ...decemberCards.map(([id])=>id)
+];
+const decemberSchedule = [];
+function decemberDaily(day) {
+  const offset = day - decemberStart;
+  // Rebuild by UTC date, including the last thirteen days of the older calendar.
+  while (decemberSchedule.length <= offset) {
+    const first = decemberStart + decemberSchedule.length;
+    const lastSeen = new Map();
+    for (let prior = first - 13; prior < first; prior++) {
+      const ids = prior < decemberStart ? dailyIds(prior) : decemberSchedule[prior - decemberStart];
+      for (const id of ids) lastSeen.set(id, prior);
+    }
+    const remaining = shuffleMine(decemberPool, first);
+    for (let date = first; remaining.length; date++) {
+      const ids = [];
+      for (let i = 0; i < 8; i++) {
+        const index = remaining.findIndex(id => !lastSeen.has(id) || date - lastSeen.get(id) >= 14);
+        if (index < 0) throw new Error("Insufficient daily questions");
+        ids.push(remaining.splice(index, 1)[0]);
+      }
+      decemberSchedule.push(ids);
+    }
+  }
+  return decemberSchedule[offset].slice();
+}
