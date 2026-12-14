@@ -344,3 +344,13 @@ Object.assign(mineAnswerNotes, {
   "races-with-wheels":{"cycle speedway":["Riders race lightweight bicycles on a short oval dirt track.","Гонщики на лёгких велосипедах едут по короткому овальному треку с грунтовым покрытием."]},
   "dice-games":{"Sagrada":["Colored dice are drafted, rolled as a shared pool, and placed into stained-glass windows.","Игроки бросают цветные кубики, выбирают их из общего запаса и собирают витражи."]}
 });
+
+Object.assign(mineAnswerNotes, {
+  "soup-bowl":{"Cullen skink":["This Scottish soup combines smoked haddock, potatoes and onions.","В этот шотландский суп кладут копчёную пикшу, картофель и лук."]},
+  "dog-breeds":{"Norwegian Lundehund":["These puffin hunters have at least six toes on each paw.","У этих охотников на тупиков на каждой лапе по шесть или больше пальцев."]},
+  "russian-cities":{"Innopolis":["This university town is in Tatarstan, near Kazan.","Этот университетский город находится в Татарстане, рядом с Казанью."]},
+  "film-actors":{"Buster Keaton":["Keaton played a train engineer in The General.","В фильме «Генерал» Китон сыграл машиниста."]},
+  "pedal-things":{"Pedal steel guitar":["The pedals change the tension of individual strings and bend their pitch.","Педали меняют натяжение отдельных струн и высоту звука."]},
+  "bouncing-things":{"High bounce putty":["Roll it into a ball and it rebounds like rubber.","Скатайте его в шарик, и он будет прыгать, как резиновый мяч."]},
+  "music-styles":{"Skiffle":["Skiffle groups often played a washboard for percussion.","В скиффл-группах ритм часто отбивали на стиральной доске."]}
+});

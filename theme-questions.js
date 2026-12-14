@@ -835,3 +835,236 @@ const dailySpecialCards = [
 3;Oxalis leaves|wood sorrel leaves;листья кислицы|кислица
 `]
 ];
+
+// December daily calendar. Keep separate from the versioned room decks.
+const decemberCards = [
+["soup-bowl","Name a soup you might order by the bowl.","Назовите суп, который можно заказать в кафе.",`
+4;Chicken soup;Куриный суп
+4;Borscht|borsch;Борщ
+0;Shchi;Щи
+0;Ramen;Рамен|рамэн
+0;Tom yum|tom yam;Том-ям
+0;Okroshka;Окрошка
+0;Solyanka;Солянка
+0;Pea soup|split pea soup;Гороховый суп
+0;Ukha;Уха
+0;Tomato soup;Томатный суп
+0;Mushroom soup;Грибной суп
+0;Cheese soup;Сырный суп
+0;Kharcho;Харчо
+0;Chicken noodle soup;Куриная лапша|куриный суп с лапшой
+1;Rassolnik;Рассольник
+1;Cold beet soup;Свекольник|холодник
+1;Milk soup;Молочный суп
+1;Meatball soup;Суп с фрикадельками
+1;Sorrel soup;Щавелевый суп|зелёный борщ
+1;Pumpkin soup;Тыквенный суп
+1;Shurpa;Шурпа
+1;French onion soup|onion soup;Луковый суп|французский луковый суп
+1;Gazpacho;Гаспачо
+1;Pho|pho bo;Фо|фо бо
+1;Miso soup;Мисо-суп|мисо
+1;Tom kha gai|tom kha;Том кха гай|том кха
+1;Lentil soup;Чечевичный суп
+1;Minestrone;Минестроне
+2;Tarator;Таратор
+2;Lohikeitto;Лохикейтто|финская уха
+2;Bouillabaisse;Буйабес
+2;Vichyssoise;Вишисуаз
+3;Cullen skink;Каллен скинк
+`],
+["dog-breeds","Name a breed of dog.","Назовите породу собак.",`
+4;German Shepherd|GSD;Немецкая овчарка
+4;Labrador Retriever|Labrador;Лабрадор-ретривер|лабрадор
+0;Siberian Husky|husky;Сибирский хаски|хаски
+0;Dachshund;Такса
+0;Poodle;Пудель
+0;Chihuahua;Чихуахуа
+0;Pug;Мопс
+0;Golden Retriever;Золотистый ретривер|голден ретривер
+0;Pembroke Welsh Corgi|corgi;Вельш-корги пемброк|корги
+0;French Bulldog;Французский бульдог
+0;Yorkshire Terrier|yorkie;Йоркширский терьер|йорк
+0;Doberman Pinscher|Dobermann;Доберман
+0;Rottweiler;Ротвейлер
+0;Dalmatian;Далматин|далматинец
+1;Central Asian Shepherd Dog|alabai;Среднеазиатская овчарка|алабай
+1;Borzoi|Russian wolfhound;Русская псовая борзая|русская борзая
+1;Samoyed;Самоед|самоедская собака
+1;Caucasian Shepherd Dog;Кавказская овчарка
+1;Akita|Akita Inu;Акита-ину|акита
+1;Shiba Inu;Сиба-ину|шиба-ину
+1;Jack Russell Terrier;Джек-рассел-терьер|джек рассел
+1;Pomeranian;Померанский шпиц
+1;Newfoundland;Ньюфаундленд|водолаз
+1;Beagle;Бигль
+1;Great Dane;Немецкий дог
+1;Chow Chow;Чау-чау
+1;Border Collie;Бордер-колли
+1;Shar Pei;Шарпей
+1;Alaskan Malamute;Аляскинский маламут|маламут
+1;Cane Corso;Кане-корсо
+2;Basenji;Басенджи
+2;Komondor;Комондор
+3;Norwegian Lundehund;Норвежский лундехунд|лундехунд
+`],
+["russian-cities","Name a city or town in Russia.","Назовите город в России.",`
+4;Moscow|Moskva;Москва|мск
+4;Saint Petersburg|St Petersburg|Petersburg|SPB;Санкт-Петербург|Питер|СПб|Ленинград|Петербург
+0;Kazan;Казань
+0;Sochi;Сочи
+0;Yekaterinburg|Ekaterinburg;Екатеринбург|Екб|Свердловск
+0;Novosibirsk;Новосибирск
+0;Nizhny Novgorod;Нижний Новгород|Горький
+0;Vladivostok;Владивосток
+0;Volgograd;Волгоград|Сталинград
+0;Kaliningrad;Калининград
+1;Samara;Самара
+1;Rostov-on-Don;Ростов-на-Дону
+1;Chelyabinsk;Челябинск
+1;Perm;Пермь
+1;Ufa;Уфа
+1;Omsk;Омск
+1;Krasnoyarsk;Красноярск
+2;Myshkin;Мышкин
+2;Gus-Khrustalny;Гусь-Хрустальный
+3;Innopolis;Иннополис
+`],
+["film-actors","Name someone who has acted in a feature film.","Назовите актёра или актрису из полнометражного кино.",`
+4;Leonardo DiCaprio|DiCaprio;Леонардо Ди Каприо|Ди Каприо|ДиКаприо|Леонардо ДиКаприо
+4;Brad Pitt;Брэд Питт|Бред Питт
+0;Tom Cruise;Том Круз
+0;Tom Hanks;Том Хэнкс|Том Хенкс
+0;Johnny Depp;Джонни Депп
+0;Angelina Jolie;Анджелина Джоли
+0;Jim Carrey;Джим Керри
+0;Keanu Reeves;Киану Ривз
+0;Jackie Chan;Джеки Чан
+0;Scarlett Johansson;Скарлетт Йоханссон
+0;Margot Robbie;Марго Робби
+0;Robert Downey Jr.;Роберт Дауни-младший|Роберт Дауни мл
+0;Yuri Nikulin;Юрий Никулин|Никулин
+0;Andrei Mironov;Андрей Миронов
+0;Alexander Petrov;Александр Петров
+1;Lyudmila Gurchenko;Людмила Гурченко|Гурченко
+1;Evgeny Leonov;Евгений Леонов
+1;Natalya Varley;Наталья Варлей
+1;Aleksandr Demyanenko;Александр Демьяненко|Демьяненко
+1;Sergei Bodrov Jr.;Сергей Бодров младший|Сергей Бодров
+1;Alisa Freindlich;Алиса Фрейндлих
+1;Tatyana Samoylova;Татьяна Самойлова
+1;Meryl Streep;Мэрил Стрип
+1;Morgan Freeman;Морган Фримен
+1;Natalie Portman;Натали Портман
+1;Ryan Gosling;Райан Гослинг|Раян Гослинг
+1;Emma Stone;Эмма Стоун
+1;Denzel Washington;Дензел Вашингтон
+1;Al Pacino;Аль Пачино
+1;Robert De Niro;Роберт Де Ниро
+2;Faina Ranevskaya;Фаина Раневская
+2;Toshiro Mifune;Тосиро Мифунэ
+3;Buster Keaton;Бастер Китон
+`],
+["pedal-things","Name something you operate with a pedal.","Назовите что-нибудь, чем управляют с помощью педали.",`
+4;Vehicle;Транспортное средство|транспорт
+0;Car|automobile;Автомобиль|машина|авто
+0;Bicycle|bike;Велосипед|велик
+0;Piano;Пианино|фортепиано
+0;Sewing machine;Швейная машинка|швейная машина
+0;Motorcycle;Мотоцикл
+0;Bus;Автобус
+1;Truck|lorry;Грузовик
+1;Tractor;Трактор
+1;Pedal boat|pedalo;Водный велосипед|катамаран с педалями
+1;Exercise bike;Велотренажёр
+1;Pedal bin;Урна с педалью|мусорное ведро с педалью
+1;Grand piano;Рояль
+1;Bass drum|kick drum;Бас-барабан|бочка
+1;Pipe organ|organ;Орган
+1;Go-kart|kart;Карт
+1;Tricycle;Трёхколёсный велосипед
+1;Tandem bicycle;Велотандем|тандем
+1;Airplane|plane;Самолёт
+1;Helicopter;Вертолёт
+1;Forklift;Вилочный погрузчик
+1;Potter's wheel;Гончарный круг
+1;Foot pump;Ножной насос
+2;Hi-hat;Хай-хэт
+2;Pedal harp;Педальная арфа|арфа
+2;Spinning wheel;Прялка
+3;Pedal steel guitar;Педальная слайд-гитара|педал-стил-гитара
+`],
+["bouncing-things","What can bounce when it hits the floor?","Что может отскочить от пола при падении?",`
+4;Ball;Мяч|мячик
+0;Rubber ball;Резиновый мяч
+0;Bouncy ball|superball;Попрыгунчик|мячик-попрыгунчик
+0;Basketball;Баскетбольный мяч
+0;Tennis ball;Теннисный мяч
+0;Soccer ball|football;Футбольный мяч
+0;Ping pong ball|table tennis ball;Шарик для пинг-понга|мяч для настольного тенниса
+1;Volleyball;Волейбольный мяч
+1;Golf ball;Мяч для гольфа
+1;Squash ball;Мяч для сквоша
+1;Rugby ball;Мяч для регби
+1;Baseball;Бейсбольный мяч
+1;Handball;Гандбольный мяч
+1;Balloon;Воздушный шарик
+1;Eraser|rubber;Ластик|стёрка
+1;Coin;Монета|монетка
+1;Cork;Пробка
+1;Spring;Пружина
+1;Rubber duck;Резиновая уточка
+1;Apple;Яблоко
+1;Orange;Апельсин
+2;Steel bearing ball;Шарик от подшипника
+2;Glass marble;Стеклянный шарик
+3;High bounce putty|silly putty;Прыгающий пластилин|умный пластилин
+`],
+["music-styles","Name a style of music.","Назовите музыкальный жанр или стиль.",`
+4;Rock|rock music;Рок
+4;Pop|pop music;Поп|поп-музыка|попса
+0;Rap;Рэп|реп
+0;Hip hop;Хип-хоп
+0;Jazz;Джаз
+0;Blues;Блюз
+0;Classical music|classical;Классическая музыка|классика
+0;Electronic music|electronica;Электронная музыка|электроника
+0;Metal;Метал|металл
+0;Country;Кантри
+0;Reggae;Регги|реггей
+0;Punk rock|punk;Панк-рок|панк
+0;Disco;Диско
+0;Folk;Фолк|народная музыка
+1;Hard rock;Хард-рок
+1;Heavy metal;Хеви-метал
+1;Progressive rock|prog rock;Прогрессивный рок|прог-рок
+1;Psychedelic rock;Психоделический рок
+1;Rock and roll|rock n roll;Рок-н-ролл
+1;Grunge;Гранж
+1;Indie rock;Инди-рок
+1;Britpop;Брит-поп
+1;Glam rock;Глэм-рок
+1;Funk;Фанк
+1;Soul;Соул
+1;Rhythm and blues|R&B;Ритм-энд-блюз
+1;Techno;Техно
+1;House;Хаус
+1;Trance;Транс
+1;Drum and bass|DnB;Драм-н-бейс|днб
+1;Dubstep;Дабстеп
+1;Ambient;Эмбиент
+1;K-pop;Кей-поп|к-поп
+1;Chanson;Шансон
+1;Trap;Трэп|треп
+1;Phonk;Фонк
+1;Gospel;Госпел
+1;Ska;Ска
+1;Bossa nova;Босанова|босса-нова
+2;Shoegaze;Шугейз
+2;Bebop;Бибоп
+2;Bluegrass;Блюграсс
+2;Trip hop;Трип-хоп
+2;Chiptune;Чиптюн
+3;Skiffle;Скиффл
+`]
+];

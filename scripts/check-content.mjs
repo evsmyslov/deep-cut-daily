@@ -5,9 +5,9 @@ import {runInNewContext} from "node:vm";
 const scripts = ["catalog-data.js","question-bank.js","everyday-questions.js","theme-questions.js","pack-questions.js","answer-expansions.js","open-questions.js","answer-notes.js"];
 const source = scripts.map(file => readFileSync(new URL(`../${file}`,import.meta.url),"utf8")).join("\n");
 const {cards,decks,packs,models,retired,maxPackLength} = runInNewContext(source + `
-  ({cards:[...themeCards,...rotationCards,...dailySpecialCards,...packQuestionCards], decks:[mineDecks[6],mineDecks[MINE_DECK_VERSION]], packs:minePacks,
+  ({cards:[...decemberCards,...themeCards,...rotationCards,...dailySpecialCards,...packQuestionCards], decks:[mineDecks[6],mineDecks[MINE_DECK_VERSION]], packs:minePacks,
     maxPackLength:Math.max(...minePackLengths),
-    retired:Object.keys(rotationReplacements), models:Object.fromEntries([...new Set([...themeCards.map(([id])=>id),...dailySpecialCards.map(([id])=>id),
+    retired:Object.keys(rotationReplacements), models:Object.fromEntries([...new Set([...decemberCards.map(([id])=>id),...themeCards.map(([id])=>id),...dailySpecialCards.map(([id])=>id),
       ...mineDecks[MINE_DECK_VERSION],...Object.values(minePacks).flatMap(pack=>pack.ids)])]
       .map(id=>[id,mineQuestion(id)]))})
 `);
@@ -25,7 +25,7 @@ for (const id of ids) {
   }
 }
 runInNewContext(source + `
-  for (const [id] of [...themeCards,...rotationCards,...dailySpecialCards,...packQuestionCards]) {
+  for (const [id] of [...decemberCards,...themeCards,...rotationCards,...dailySpecialCards,...packQuestionCards]) {
     const model=mineQuestion(id);
     for (const [i,[tier,en,ru]] of catalog[id][2].entries()) {
       for (const name of [...en.split("|"),...ru.split("|")]) {
@@ -42,7 +42,15 @@ runInNewContext(source + `
   }
   for (let offset=0;offset<90;offset++) {
     const ids=dailyIds(MINE_DAY+2+offset);
-    if (new Set(ids).size!==8 || ids.some(id=>!mineDecks[MINE_DECK_VERSION].includes(id))) throw new Error("Invalid daily pack");
+    if (new Set(ids).size!==8 || ids.some(id=>!decemberPool.includes(id))) throw new Error("Invalid daily pack");
+  }
+  if (new Set(decemberPool).size!==128 || decemberPool.length!==128) throw new Error("Invalid pool");
+  const lastDay = new Map();
+  for (let day=decemberStart-13; day<decemberStart+730; day++) {
+    for (const id of dailyIds(day)) {
+      if (!hasMineQuestion(id) || (day>=decemberStart && day-lastDay.get(id)<14)) throw new Error("Daily repeat "+id);
+      lastDay.set(id,day);
+    }
   }
   for (const [id,expansion] of Object.entries(mineAnswerExpansions)) {
     if (!Object.hasOwn(catalog,id)) throw new Error("Unknown expanded question: "+id);
@@ -107,11 +115,11 @@ const noteCount=runInNewContext(source + `
       }
     }
   }
-  for (const id of [...mineDecks[MINE_DECK_VERSION],...[...dailySpecialCards,...packQuestionCards].map(([id])=>id)]) {
+  for (const id of [...mineDecks[MINE_DECK_VERSION],...[...decemberCards,...dailySpecialCards,...packQuestionCards].map(([id])=>id)]) {
     const best=mineQuestion(id).entries.find(entry=>entry.tier===3);
     if (!mineAnswerNotes[id]?.[best?.en]) throw new Error(id+" is missing a +120 answer note");
   }
   Object.values(mineAnswerNotes).reduce((sum,notes)=>sum+Object.keys(notes).length,0);
 `);
 const addedAnswers=ids.reduce((sum,id)=>sum+models[id].entries.length,0);
-console.log(`${decks[1].length} active questions, ${ids.length} validated editorial cards with ${addedAnswers} answers, ${noteCount} bilingual answer notes, ${retired.length} retired prompts, ${Object.keys(packs).length} themed expeditions`);
+console.log(`${decks[1].length} endless questions, 128 daily questions, ${ids.length} validated editorial cards with ${addedAnswers} answers, ${noteCount} bilingual answer notes, ${retired.length} retired prompts, ${Object.keys(packs).length} themed expeditions`);
