@@ -1214,12 +1214,13 @@ const originalMinePacks = {
   nature:{en:"Nature",ru:"Природа",ids:["trees","birds","houseplants","striped-animals","animal-shells","freshwater-fish","swimming-birds","underwater-mammals","visible-weather","birds-red","plants-climb"]}
 };
 const minePackLengths=[7,12];
-const minePackVersion=2;
+const minePackVersion=3;
 function minePack(id) {
   return Object.hasOwn(minePacks,id) ? minePacks[id] : null;
 }
 function packIds(id,seed,version=MINE_DECK_VERSION,packVersion=minePackVersion) {
-  const pack=(version===7 && originalMinePacks[id]) || (packVersion===1 ? previousMinePacks[id] : minePack(id));
+  const packs = packVersion===1 ? previousMinePacks : packVersion===2 ? secondMinePacks : minePacks;
+  const pack = (version===7 && originalMinePacks[id]) || packs[id];
   return pack ? shuffleMine(pack.ids,seed) : [];
 }
 const themedGroups = [
@@ -1264,14 +1265,21 @@ const additionsByPack={
   food:["daily-dipping-foods","foods-on-skewers","foods-in-edible-wraps"],
   nature:["fruit-pits","gemstones","marsupials","animals-that-build-nests","plants-with-thorns","animals-that-change-color"]
 };
-const minePacks=Object.fromEntries(Object.entries(previousMinePacks).map(([id,pack])=>[
+const secondMinePacks=Object.fromEntries(Object.entries(previousMinePacks).map(([id,pack])=>[
   id,{...pack,ids:[...new Set([...pack.ids,...additionsByPack[id]])]}
 ]));
-Object.assign(minePacks,{
+Object.assign(secondMinePacks,{
   geography:{en:"Around the world",ru:"Вокруг света",ids:["countries","capitals","star-flags","rivers","mountains","islands","daily-metropolitan-capitals","public-transport","lake-countries","volcanic-islands","rivers-through-capitals","bridge-cities"]},
   science:{en:"Science and technology",ru:"Наука и техника",ids:["elements","metals","constellations","programming","water-machines","length-units","lens","spacecraft","observatory","gemstones","solar-system-moons","measuring-scales"]},
   games:{en:"Sports and games",ru:"Спорт и игры",ids:["sports-with-a-ball","races-with-wheels","card-games","board-games","video-games","daily-fishing-games","goal-sports","ice-sports","tile-laying-games","games-with-a-glider","things-on-wheels","dice-games"]}
 });
+const thirdPackAdditions = {
+  food:["pasta-shapes"], geography:["named-deserts"],
+  music:["bowed-strings"], games:["horse-sports"]
+};
+const minePacks = Object.fromEntries(Object.entries(secondMinePacks).map(([id,pack])=>[
+  id, {...pack, ids:[...pack.ids, ...(thirdPackAdditions[id] ?? [])]}
+]));
 mineDecks[8]=rotationGroups.flat();
 mineCalendars.push({from:MINE_DAY+2,order:interleaveQuestionGroups(rotationGroups,20261125)});
 

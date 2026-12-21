@@ -354,3 +354,10 @@ Object.assign(mineAnswerNotes, {
   "bouncing-things":{"High bounce putty":["Roll it into a ball and it rebounds like rubber.","Скатайте его в шарик, и он будет прыгать, как резиновый мяч."]},
   "music-styles":{"Skiffle":["Skiffle groups often played a washboard for percussion.","В скиффл-группах ритм часто отбивали на стиральной доске."]}
 });
+
+Object.assign(mineAnswerNotes, {
+  "pasta-shapes":{"Radiatori":["The ridges resemble radiator fins and catch the sauce.","Рёбрышки напоминают батарею и удерживают соус."]},
+  "named-deserts":{"Tabernas Desert":["This desert in southern Spain has doubled as the American West in films.","В этой пустыне на юге Испании снимали Дикий Запад для вестернов."]},
+  "bowed-strings":{"Crwth":["This Welsh lyre is played with a bow.","По струнам этой валлийской лиры проводят смычком."]},
+  "horse-sports":{"Tent pegging":["A rider at a gallop picks up a ground peg with a lance or sword.","Всадник на скаку подхватывает колышек с земли копьём или саблей."]}
+});

@@ -1066,5 +1066,25 @@ const decemberCards = [
 2;Trip hop;Трип-хоп
 2;Chiptune;Чиптюн
 3;Skiffle;Скиффл
+1;Black metal;Блэк-метал|блэк метал
+1;Death metal;Дэт-метал|дет-метал
+1;Thrash metal;Трэш-метал|треш-металл
+1;Doom metal;Дум-метал
+1;Power metal;Пауэр-метал
+1;Symphonic metal;Симфоник-метал|симфонический метал
+1;Speed metal;Спид-метал
+1;Nu metal|nu-metal;Ню-метал|ну-метал
+1;Alternative rock|alt rock;Альтернативный рок|альт-рок
+1;Post-rock|postrock;Построк|пост-рок
+1;Math rock;Математический рок|мат-рок
+1;Art rock;Арт-рок
+1;Acid rock;Кислотный рок|эйсид-рок
+1;Garage rock;Гаражный рок
+1;Surf rock;Сёрф-рок
+1;Folk rock;Фолк-рок
+1;Noise rock;Нойз-рок|шумовой рок
+1;Post-punk|postpunk;Постпанк|пост-панк
+1;New wave;Новая волна|нью-вейв
+1;Synth-pop|synthpop;Синти-поп|синтипоп
 `]
 ];

@@ -53,3 +53,12 @@ The small bilingual sets were selected for the condition in each prompt. Product
 * [TMDB 5000 credits and movies](https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata). Joined by movie ID. For bulk additions required two or more top-12 cast credits with named roles in released films lasting at least 60 minutes. Excluded TV movies, documentaries, animation, self, voice, archive and uncredited roles from this selection. This is a coverage filter, not an eligibility rule for players.
 * [Russian cities](https://github.com/pensnarik/russian-cities/blob/master/russian-cities.json). Combined identical city names, included romanizations and common alternative names. Excluded Crimea and Sevastopol from the import.
 * [Dog breeds](https://en.wikipedia.org/wiki/List_of_dog_breeds) including historical breeds, [soups](https://en.wikipedia.org/wiki/List_of_soups), [music styles](https://en.wikipedia.org/wiki/List_of_music_styles), [pedal steel](https://en.wikipedia.org/wiki/Pedal_steel_guitar) and [bouncing putty](https://en.wikipedia.org/wiki/Silly_Putty). Short bilingual examples and notes are editorial. Bulk names without a verified Russian equivalent use the source spelling.
+
+## Themed expeditions, version 3
+
+- Food uses [pasta shapes](https://en.wikipedia.org/wiki/List_of_pasta). Broad families such as filled pasta earn 10. Specific shapes have their own entries.
+- Geography uses [deserts by region](https://en.wikipedia.org/wiki/List_of_deserts) and [Chihuahuan Desert](https://en.wikipedia.org/wiki/Chihuahuan_Desert). Polar deserts count.
+- Music uses [bowed instruments](https://en.wikipedia.org/wiki/Bowed_string_instrument) and [electric violin](https://en.wikipedia.org/wiki/Electric_violin). The 20 additional genre names from black metal through synth-pop were checked against [MusicBrainz](https://musicbrainz.org/genres). Their provisional score is 55.
+- Sports uses [equestrian disciplines](https://en.wikipedia.org/wiki/List_of_equestrian_sports) and [endurance riding](https://en.wikipedia.org/wiki/Endurance_riding). Horse racing is the broad category. Flat racing and steeplechase are distinct events.
+
+[OpenKrillion](https://github.com/VulcanEon/openkrillion.com-service) informed the short prompt and rarity approach. Questions, bilingual aliases and tiers were composed for Rare Below.
