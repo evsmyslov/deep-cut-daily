@@ -511,3 +511,119 @@ const packQuestionCards = [
 3;Sagrada;Саграда
 `]
 ];
+
+packQuestionCards.push(
+["pasta-shapes","Name a type of pasta.","Назовите вид макаронных изделий.",`
+4;Long pasta;Длинная паста|длинные макароны
+4;Stuffed pasta|filled pasta;Паста с начинкой
+4;Noodles;Лапша
+0;Spaghetti;Спагетти
+0;Macaroni;Макароны|маккерони
+0;Penne;Пенне|перья
+0;Farfalle|bow ties|bow tie pasta;Фарфалле|бантики|бабочки
+0;Fusilli;Фузилли|спиральки
+0;Vermicelli;Вермишель
+0;Lasagne|lasagna;Лазанья
+0;Ravioli;Равиоли
+0;Elbow macaroni|elbows;Рожки
+1;Tagliatelle;Тальятелле|тальятелли
+1;Fettuccine|fettuccini;Феттучине|фетучини|феттучини
+1;Linguine|linguini;Лингвини|лингвине
+1;Cannelloni;Каннеллони|канеллони
+1;Tortellini;Тортеллини
+1;Conchiglie|shells;Конкилье|ракушки
+1;Rigatoni;Ригатони
+1;Bucatini;Букатини
+1;Orzo|risoni;Орзо|ризони
+1;Pappardelle;Паппарделле|папарделле
+1;Capellini;Капеллини
+1;Cavatappi;Каватаппи
+2;Orecchiette;Орекьетте|ушки
+2;Rotelle|wagon wheels;Ротелле|колёсики
+2;Ditalini;Диталини
+2;Trofie;Трофи|трофье
+2;Ziti;Зити
+2;Mafaldine|reginette;Мафальдине|реджинетте
+3;Radiatori;Радиатори|радиаторы
+`],
+["named-deserts","Name a desert on Earth.","Назовите пустыню на Земле.",`
+0;Sahara|Sahara Desert;Сахара|пустыня Сахара
+0;Gobi|Gobi Desert;Гоби|пустыня Гоби
+0;Kalahari|Kalahari Desert;Калахари
+0;Atacama|Atacama Desert;Атакама
+0;Namib|Namib Desert;Намиб
+1;Arabian Desert;Аравийская пустыня|Аравийская
+1;Mojave|Mojave Desert;Мохаве
+1;Sonoran Desert|Sonora;Сонора
+1;Thar|Thar Desert|Great Indian Desert;Тар|Великая Индийская пустыня
+1;Karakum|Kara Kum Desert;Каракумы|Каракум
+1;Kyzylkum|Kyzyl Kum Desert;Кызылкум|Кызылкумы
+1;Taklamakan|Takla Makan Desert|Taklimakan;Такла-Макан|Такламакан
+1;Negev|Negev Desert;Негев
+1;Antarctic Desert|Antarctica;Антарктическая пустыня|Антарктида
+1;Arctic Desert;Арктическая пустыня
+1;Great Victoria Desert;Большая пустыня Виктория
+1;Great Sandy Desert;Большая Песчаная пустыня
+1;Patagonian Desert|Patagonian Steppe;Патагонская пустыня|Патагонская степь
+2;Simpson Desert|Simpson;Пустыня Симпсон|Симпсон
+2;Gibson Desert;Пустыня Гибсона|Гибсона
+2;Chihuahuan Desert;Чиуауа|пустыня Чиуауа
+2;Danakil Desert|Danakil;Данакиль
+2;Rub al Khali|Empty Quarter;Руб-эль-Хали|Руб-аль-Хали
+2;Dasht-e Lut|Lut Desert;Деште-Лут
+2;Dasht-e Kavir|Great Salt Desert;Деште-Кевир|Большая Соляная пустыня
+3;Tabernas Desert|Tabernas;Табернас|пустыня Табернас
+`],
+["bowed-strings","Name an instrument played with a bow.","Назовите инструмент, на котором играют смычком.",`
+0;Violin|fiddle;Скрипка
+0;Cello|violoncello;Виолончель
+0;Viola;Альт|скрипичный альт
+0;Double bass|upright bass|contrabass;Контрабас
+1;Electric violin;Электроскрипка|электрическая скрипка
+1;Viola da gamba|bass viol;Виола да гамба|гамба
+1;Erhu|Chinese fiddle;Эрху|китайская скрипка
+1;Morin khuur|horsehead fiddle|matouqin;Морин хуур|морин хур|моринхур
+1;Rebec;Ребек
+1;Rebab|rabab;Ребаб|рабаб
+1;Kamancheh|kamancha;Кеманча|каманча
+1;Gadulka;Гадулка
+1;Sarangi;Саранги
+1;Hardanger fiddle|hardingfele;Хардингфеле|хардангерская скрипка
+1;Nyckelharpa|keyed fiddle;Никельхарпа|нюкельхарпа
+2;Viola d'amore;Виоль д’амур|виола д’аморе
+2;Pochette|kit violin;Пошетта|карманная скрипка
+2;Banhu;Баньху
+2;Gaohu;Гаоху
+2;Jinghu;Цзинху
+2;Zhonghu;Чжунху
+2;Sihu;Сыху
+2;Gehu;Гэху
+2;Kobyz|qobyz;Кобыз|кыл-кобыз
+3;Crwth|crowd lyre;Кротта|крута
+`],
+["horse-sports","Name a sport or event in which a horse competes.","Назовите вид спорта или соревнование, где участвует лошадь.",`
+4;Horse racing|racing;Скачки|конные скачки
+0;Dressage;Выездка
+0;Show jumping|stadium jumping;Конкур|преодоление препятствий
+0;Polo|horse polo;Поло|конное поло
+0;Rodeo;Родео
+1;Eventing|three day eventing;Конное троеборье|троеборье
+1;Harness racing|trotting;Рысистые бега|бега
+1;Steeplechase|steeple chase;Стипль-чез|стипльчез
+1;Flat racing;Гладкие скачки
+1;Endurance riding|equestrian endurance;Конные пробеги|дистанционные конные пробеги
+1;Equestrian vaulting|vaulting;Вольтижировка
+1;Horseball|horse ball;Хорсбол|хорсболл
+1;Mounted archery|horseback archery;Конная стрельба из лука|стрельба из лука верхом
+1;Equestrian skijoring|skijoring;Конный скиджоринг|скиджоринг
+1;Barrel racing;Гонки вокруг бочек|баррел-рейсинг
+1;Reining;Рейнинг
+1;Cutting;Каттинг
+2;Polocrosse;Полокросс
+2;Buzkashi;Бузкаши
+2;Team penning;Тим-пеннинг
+2;Working equitation;Рабочая выездка|рабочая эквитация
+2;Horse pulling;Соревнования тяжеловозов на силу тяги|перетягивание грузов лошадьми
+3;Tent pegging;Тентпеггинг|тент-пеггинг
+`]
+);
