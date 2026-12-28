@@ -1214,12 +1214,12 @@ const originalMinePacks = {
   nature:{en:"Nature",ru:"Природа",ids:["trees","birds","houseplants","striped-animals","animal-shells","freshwater-fish","swimming-birds","underwater-mammals","visible-weather","birds-red","plants-climb"]}
 };
 const minePackLengths=[7,12];
-const minePackVersion=3;
+const minePackVersion=4;
 function minePack(id) {
   return Object.hasOwn(minePacks,id) ? minePacks[id] : null;
 }
 function packIds(id,seed,version=MINE_DECK_VERSION,packVersion=minePackVersion) {
-  const packs = packVersion===1 ? previousMinePacks : packVersion===2 ? secondMinePacks : minePacks;
+  const packs = packHistory[packVersion] ?? minePacks;
   const pack = (version===7 && originalMinePacks[id]) || packs[id];
   return pack ? shuffleMine(pack.ids,seed) : [];
 }
@@ -1277,9 +1277,17 @@ const thirdPackAdditions = {
   food:["pasta-shapes"], geography:["named-deserts"],
   music:["bowed-strings"], games:["horse-sports"]
 };
-const minePacks = Object.fromEntries(Object.entries(secondMinePacks).map(([id,pack])=>[
-  id, {...pack, ids:[...pack.ids, ...(thirdPackAdditions[id] ?? [])]}
-]));
+function extendPacks(base, additions) {
+  return Object.fromEntries(Object.entries(base).map(([id,pack])=>[
+    id, {...pack, ids:[...pack.ids, ...(additions[id] ?? [])]}
+  ]));
+}
+const thirdMinePacks = extendPacks(secondMinePacks, thirdPackAdditions);
+const minePacks = extendPacks(thirdMinePacks, {
+  food:["cheese-varieties"], geography:["named-lakes"],
+  cinema:["cartoon-cats"], science:["namesake-units"]
+});
+const packHistory = {1:previousMinePacks, 2:secondMinePacks, 3:thirdMinePacks};
 mineDecks[8]=rotationGroups.flat();
 mineCalendars.push({from:MINE_DAY+2,order:interleaveQuestionGroups(rotationGroups,20261125)});
 

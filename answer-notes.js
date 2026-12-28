@@ -361,3 +361,10 @@ Object.assign(mineAnswerNotes, {
   "bowed-strings":{"Crwth":["This Welsh lyre is played with a bow.","По струнам этой валлийской лиры проводят смычком."]},
   "horse-sports":{"Tent pegging":["A rider at a gallop picks up a ground peg with a lance or sword.","Всадник на скаку подхватывает колышек с земли копьём или саблей."]}
 });
+
+Object.assign(mineAnswerNotes, {
+  "cheese-varieties":{"Caciocavallo":["Pairs of these Italian cheeses traditionally hang over a pole to mature.","Для созревания головки этого итальянского сыра связывают попарно и перекидывают через жердь."]},
+  "named-lakes":{"Lake Vostok":["This Antarctic lake lies beneath roughly four kilometres of ice.","Это озеро в Антарктиде скрыто под слоем льда толщиной около четырёх километров."]},
+  "cartoon-cats":{"Mittens":["The alley cat Mittens teaches Bolt how to beg for food.","В мультфильме «Вольт» уличная кошка Варежка учит пса выпрашивать еду."]},
+  "namesake-units":{"Sverdrup":["Oceanographers named this unit of volume transport after Harald Sverdrup. One sverdrup is a million cubic metres per second.","Единицу расхода воды назвали в честь океанографа Харальда Свердрупа. Один свердруп равен миллиону кубометров в секунду."]}
+});
