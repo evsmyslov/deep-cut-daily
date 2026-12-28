@@ -545,6 +545,30 @@ packQuestionCards.push(
 2;Ziti;Зити
 2;Mafaldine|reginette;Мафальдине|реджинетте
 3;Radiatori;Радиатори|радиаторы
+1;Agnolotti;Аньолотти|аньолоти
+1;Anelli;Анелли|колечки
+1;Bigoli;Биголи
+1;Busiate;Бузиате|бусиате
+1;Campanelle|gigli;Кампанелле|кампанелли
+1;Cappelletti;Каппеллетти|капеллетти
+1;Casarecce;Казаречче|касаречче
+1;Cavatelli;Кавателли
+1;Conchiglioni;Конкильони|большие ракушки
+1;Corzetti|croxetti;Корцетти|кроксетти
+1;Fregula|fregola;Фрегула|фрегола
+1;Gemelli;Джемелли
+1;Lumache;Лумаке|улитки
+1;Malloreddus|gnocchetti sardi;Маллореддус|ньоккетти сарди
+1;Manicotti;Маникотти
+1;Paccheri;Паккери
+1;Pici;Пичи
+1;Pizzoccheri;Пиццоккери
+1;Scialatielli;Шалатиелли
+1;Stelline|little stars;Стеллине|звёздочки
+1;Strozzapreti;Строццапрети
+1;Tagliolini;Тальолини
+1;Tortelloni;Тортеллони
+1;Trenette;Тренетте
 `],
 ["named-deserts","Name a desert on Earth.","Назовите пустыню на Земле.",`
 0;Sahara|Sahara Desert;Сахара|пустыня Сахара
@@ -573,6 +597,21 @@ packQuestionCards.push(
 2;Dasht-e Lut|Lut Desert;Деште-Лут
 2;Dasht-e Kavir|Great Salt Desert;Деште-Кевир|Большая Соляная пустыня
 3;Tabernas Desert|Tabernas;Табернас|пустыня Табернас
+1;Karoo|Karoo Desert;Карру|Кару
+1;Libyan Desert;Ливийская пустыня|Ливийская
+1;Nubian Desert;Нубийская пустыня|Нубийская
+1;White Desert;Белая пустыня
+1;Ténéré|Ténéré Desert;Тенере
+1;Black Rock Desert;Блэк-Рок|пустыня Блэк-Рок
+1;Painted Desert;Цветная пустыня|Пейнтед-Дезерт
+1;Great Basin Desert;Пустыня Большого Бассейна
+1;Colorado Desert;Пустыня Колорадо|Колорадо
+1;Registan Desert|Registan;Регистан
+1;Badain Jaran Desert|Badain Jaran;Бадын-Джаран|Бадань-Цзилинь
+1;Tengger Desert|Tengger;Тэнгэр|Тенгер
+1;Little Sandy Desert;Малая Песчаная пустыня
+1;Tanami Desert|Tanami;Танами
+1;Strzelecki Desert|Strzelecki;Пустыня Стшелецкого|Стшелецкого
 `],
 ["bowed-strings","Name an instrument played with a bow.","Назовите инструмент, на котором играют смычком.",`
 0;Violin|fiddle;Скрипка
@@ -625,5 +664,142 @@ packQuestionCards.push(
 2;Working equitation;Рабочая выездка|рабочая эквитация
 2;Horse pulling;Соревнования тяжеловозов на силу тяги|перетягивание грузов лошадьми
 3;Tent pegging;Тентпеггинг|тент-пеггинг
+`]
+);
+
+packQuestionCards.push(
+["cheese-varieties","Name a type of cheese.","Назовите сорт сыра.",`
+4;Hard cheese;Твёрдый сыр
+4;Soft cheese;Мягкий сыр
+4;Blue cheese;Голубой сыр|сыр с голубой плесенью
+4;Goat cheese|goat's cheese;Козий сыр
+0;Parmesan|Parmigiano Reggiano;Пармезан|пармиджано реджано
+0;Mozzarella;Моцарелла|моцарела
+0;Cheddar;Чеддер|чеддар
+0;Gouda;Гауда
+0;Brie;Бри
+0;Camembert;Камамбер
+0;Feta;Фета
+0;Russian cheese|Rossiysky;Российский сыр|российский
+0;Suluguni|sulguni;Сулугуни
+0;Adyghe cheese|Circassian cheese;Адыгейский сыр|адыгейский
+1;Edam;Эдам|эдамер
+1;Maasdam;Маасдам|масдам
+1;Brynza|bryndza;Брынза
+1;Halloumi|haloumi;Халуми|халлуми
+1;Roquefort;Рокфор
+1;Gorgonzola;Горгонзола|горгонцола
+1;Mascarpone;Маскарпоне
+1;Ricotta;Рикотта
+1;Burrata;Буррата|буратта
+1;Emmental|Emmentaler;Эмменталь|эмменталер
+1;Gruyère;Грюйер
+1;Paneer;Панир
+1;Raclette;Раклет
+1;Chechil;Чечил|сыр косичка
+1;Pecorino Romano;Пекорино романо
+2;Manchego;Манчего
+2;Stilton;Стилтон
+2;Reblochon;Реблошон
+2;Mimolette;Мимолет|мимолетт
+3;Caciocavallo;Качокавалло|качокавало
+`],
+["named-lakes","Name a lake anywhere in the world.","Назовите любое озеро мира.",`
+0;Lake Baikal|Baikal;Байкал|озеро Байкал
+0;Lake Ladoga|Ladoga;Ладожское озеро|Ладога|Ладожское
+0;Lake Onega|Onega;Онежское озеро|Онега|Онежское
+0;Lake Victoria|Victoria;Виктория|озеро Виктория
+0;Lake Michigan|Michigan;Мичиган|озеро Мичиган
+0;Lake Titicaca|Titicaca;Титикака|озеро Титикака
+0;Loch Ness;Лох-Несс|Лохнесс
+0;Caspian Sea|Caspian;Каспийское море|Каспий
+1;Dead Sea;Мёртвое море
+1;Lake Superior|Superior;Верхнее озеро|озеро Верхнее|Верхнее
+1;Lake Erie|Erie;Эри|озеро Эри
+1;Lake Huron|Huron;Гурон|озеро Гурон
+1;Lake Ontario|Ontario;Онтарио|озеро Онтарио
+1;Lake Chad|Chad;Чад|озеро Чад
+1;Lake Tanganyika|Tanganyika;Танганьика|озеро Танганьика
+1;Lake Malawi|Lake Nyasa|Nyasa|Malawi;Малави|Ньяса
+1;Lake Balkhash|Balkhash;Балхаш
+1;Issyk-Kul|Lake Issyk Kul;Иссык-Куль|Иссыккуль
+1;Lake Peipus|Peipus;Чудское озеро|Чудско-Псковское озеро|Чудское
+1;Lake Geneva|Lake Leman|Lac Léman;Женевское озеро|Леман
+1;Lake Como|Como;Комо|озеро Комо
+1;Lake Sevan|Sevan;Севан
+1;Lake Seliger|Seliger;Селигер
+1;Lake Ilmen|Ilmen;Ильмень
+1;Lake Tahoe|Tahoe;Тахо
+1;Great Salt Lake;Большое Солёное озеро
+2;Great Slave Lake;Большое Невольничье озеро
+2;Great Bear Lake;Большое Медвежье озеро
+2;Lake Taymyr|Lake Taimyr|Taymyr|Taimyr;Таймыр|озеро Таймыр
+2;Lake Teletskoye|Teletskoye;Телецкое озеро|Телецкое
+3;Lake Vostok|Vostok;Озеро Восток|Восток
+`],
+["cartoon-cats","Name a cat from an animated film or series.","Назовите кота или кошку из мультфильма или мультсериала.",`
+0;Tom|Tom Cat|Thomas Cat;Том|кот Том
+0;Garfield;Гарфилд|Гарфильд
+0;Matroskin|Cat Matroskin;Матроскин|кот Матроскин
+0;Leopold|Leopold the Cat;Леопольд|кот Леопольд
+0;Puss in Boots;Кот в сапогах
+0;Cheshire Cat|the Cheshire Cat;Чеширский кот
+0;Sylvester|Sylvester the Cat;Сильвестр|кот Сильвестр
+1;Felix the Cat|Felix;Кот Феликс|Феликс
+1;Gumball Watterson|Gumball;Гамбол Уоттерсон|Гамбол
+1;Kitten Named Woof|Woof|Gav;Котёнок по имени Гав|Гав
+1;Jiji;Дзидзи|Зизи|Джи-Джи
+1;Lucifer;Люцифер
+1;Marie;Мари
+1;Duchess;Герцогиня
+1;Thomas O'Malley|O'Malley;Томас О’Мэлли|Томас О’Малли|О’Мэлли
+1;Berlioz;Берлиоз
+1;Toulouse;Тулуз
+1;Figaro;Фигаро
+1;Dinah;Дина
+1;Oliver;Оливер
+1;Luna;Луна
+1;Artemis;Артемис
+1;Azrael;Азраэль|Азраил
+1;Snowball II|Snowball 2;Снежок II|Снежок 2|Снежок Второй
+1;Top Cat;Топ Кэт|кот Топ
+2;Heathcliff;Хитклифф
+2;Catbus|Cat Bus;Котобус|кот-автобус
+2;Simon’s Cat|Simons Cat;Кот Саймона
+3;Mittens;Варежка|кошка Варежка
+`],
+["namesake-units","Name a unit of measurement named after a person.","Назовите единицу измерения, названную в честь человека.",`
+0;Watt;Ватт
+0;Volt;Вольт
+0;Ampere|amp;Ампер
+0;Newton;Ньютон
+0;Joule;Джоуль
+0;Degree Celsius|Celsius;Градус Цельсия|Цельсий|Цельсия
+0;Degree Fahrenheit|Fahrenheit;Градус Фаренгейта|Фаренгейт|Фаренгейта
+0;Kelvin;Кельвин
+0;Pascal;Паскаль
+0;Ohm;Ом
+0;Hertz;Герц
+1;Tesla;Тесла
+1;Coulomb;Кулон
+1;Farad;Фарад
+1;Henry;Генри
+1;Weber;Вебер
+1;Siemens;Сименс
+1;Becquerel;Беккерель
+1;Gray;Грей
+1;Sievert;Зиверт
+1;Curie;Кюри
+1;Gauss;Гаусс
+1;Decibel|dB;Децибел|дБ
+1;Bel;Бел
+1;Roentgen|röntgen;Рентген
+1;Dalton;Дальтон
+2;Oersted;Эрстед
+2;Poise;Пуаз
+2;Angstrom|ångström;Ангстрем
+2;Stokes;Стокс
+2;Torr;Торр
+3;Sverdrup;Свердруп
 `]
 );

@@ -62,3 +62,11 @@ The small bilingual sets were selected for the condition in each prompt. Product
 - Sports uses [equestrian disciplines](https://en.wikipedia.org/wiki/List_of_equestrian_sports) and [endurance riding](https://en.wikipedia.org/wiki/Endurance_riding). Horse racing is the broad category. Flat racing and steeplechase are distinct events.
 
 [OpenKrillion](https://github.com/VulcanEon/openkrillion.com-service) informed the short prompt and rarity approach. Questions, bilingual aliases and tiers were composed for Rare Below.
+
+## Themed expeditions, version 4
+
+- Food — [cheese varieties](https://en.wikipedia.org/wiki/List_of_cheeses) and [Caciocavallo](https://en.wikipedia.org/wiki/Caciocavallo). Broad cheese families earn 10 points. Named varieties have individual tiers.
+- Geography — [lakes by area](https://en.wikipedia.org/wiki/List_of_lakes_by_area), [Lake Vostok](https://en.wikipedia.org/wiki/Lake_Vostok), [Loch Ness](https://en.wikipedia.org/wiki/Loch_Ness), [Dead Sea](https://en.wikipedia.org/wiki/Dead_Sea), [Geneva](https://en.wikipedia.org/wiki/Lake_Geneva), [Sevan](https://en.wikipedia.org/wiki/Lake_Sevan), [Seliger](https://en.wikipedia.org/wiki/Lake_Seliger), [Ilmen](https://en.wikipedia.org/wiki/Lake_Ilmen), [Tahoe](https://en.wikipedia.org/wiki/Lake_Tahoe) and [Teletskoye](https://en.wikipedia.org/wiki/Lake_Teletskoye). Inland saline lakes count even when their names contain “sea”.
+- Cinema — [animated cats](https://en.wikipedia.org/wiki/List_of_fictional_cats_in_animation), [Three from Prostokvashino](https://en.wikipedia.org/wiki/Three_from_Prostokvashino), [Bolt](https://en.wikipedia.org/wiki/Bolt_(2008_film)) and [Simon's Cat](https://en.wikipedia.org/wiki/Simon%27s_Cat).
+- Science — [units named after people](https://en.wikipedia.org/wiki/List_of_scientific_units_named_after_people) and [the sverdrup](https://en.wikipedia.org/wiki/Sverdrup).
+- Existing prompts — checked 24 additional [pasta shapes](https://en.wikipedia.org/wiki/List_of_pasta) and 15 [deserts](https://en.wikipedia.org/wiki/List_of_deserts). All additions to these two prompts start at 55 points.
